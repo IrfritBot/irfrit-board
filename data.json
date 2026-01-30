@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    {
+      "id": "94521823-e997-4773-ae3d-c2595939cfa9",
+      "title": "Buy cheap SIM card for WhatsApp",
+      "description": "Get a cheap Italian prepaid SIM (ho Mobile, Iliad, ~€5-10) to set up WhatsApp channel for Clawdbot. Pop it in spare phone, receive verification SMS, then link to Clawdbot via QR. After that the phone can go in a drawer.",
+      "column": "henry",
+      "priority": "normal",
+      "assignee": null,
+      "createdAt": "2026-01-28T21:58:56.875Z",
+      "updatedAt": "2026-01-28T21:58:56.875Z",
+      "createdBy": "henry",
+      "order": 1
+    }
+  ],
+  "columns": [
+    "inbox",
+    "irfrit",
+    "henry",
+    "in-progress",
+    "done"
+  ],
+  "columnLabels": {
+    "inbox": "Inbox",
+    "irfrit": "Irfrit 🔥",
+    "henry": "Henry",
+    "in-progress": "In Progress",
+    "done": "Done ✓"
+  }
+}
